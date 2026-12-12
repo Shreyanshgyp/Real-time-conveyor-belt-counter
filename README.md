@@ -14,7 +14,8 @@ The project includes a synthetic conveyor-belt video generator, an object detect
 
 The annotated video overlays the detected objects, track IDs, estimated object speeds, counting line, running object count, belt speed, and stopped/running status.
 
-![Annotated conveyor belt output](docs/demo_output.png)
+![Annotated conveyor belt output](<img width="960" height="540" alt="Analysis output 1" src="https://github.com/user-attachments/assets/c942e333-2cd7-4696-a0d8-365607ecbddc" />
+)
 
 The sample frame above is taken from `annotated_raw.mp4` at approximately 20 seconds. The overlay shows the cumulative count, flux cross-check, belt speed, last counted object's speed, object track IDs, bounding boxes, and the virtual counting line.
 
